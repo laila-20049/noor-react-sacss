@@ -1,0 +1,30 @@
+// src/styles/main.scss
+
+$primary-color: #FFD700; // لون أصفر
+$bg-color: #000; // أسود للخلفية
+
+body {
+  background-color: $bg-color;
+  color: $primary-color;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: $primary-color;
+}
+
+button {
+  background-color: $primary-color;
+  color: black;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s;
+
+  &:hover {
+    background-color: darken($primary-color, 10%);
+  }
+}
